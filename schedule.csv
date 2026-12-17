@@ -1,0 +1,7 @@
+collection,start_day,duration_days,phase
+Foundation,0,14,substructure
+Columns,14,21,superstructure
+Slabs,28,28,superstructure
+Walls,49,35,envelope
+Roof,84,21,roofing
+Finishes,105,30,finishes
